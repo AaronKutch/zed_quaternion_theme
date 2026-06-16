@@ -4,4 +4,4 @@ version = "0.1.0"
 schema_version = 1
 authors = ["Aaron Kutch"]
 description = "Dark color theme with CIELAB color choices"
-repository = "https://github.com/AaronKutch/quaternion_theme"
+repository = "https://github.com/AaronKutch/zed_quaternion_theme"
