@@ -158,7 +158,7 @@
           "comment": { "color": "#777777ff", "font_style": "italic" },
           "comment.doc": { "color": "#777777ff", "font_style": "italic" },
           "keyword": { "color": "#00b2ffff" },
-          "operator": { "color": "#00b2ffff" },
+          "operator": { "color": "#c49d00ff" },
           "type": { "color": "#00cb9dff" },
           "type.builtin": { "color": "#00cb9dff" },
           "enum": { "color": "#00cb9dff" },
