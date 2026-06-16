@@ -31,7 +31,7 @@
         "text.muted": "#a0a0a0ff",
         "text.placeholder": "#666666ff",
         "text.disabled": "#555555ff",
-        "text.accent": "#00b2ffff",
+        "text.accent": "#a35bffff",
         "icon": "#b8b8b8ff",
         "icon.muted": "#a0a0a0ff",
         "icon.disabled": "#a0a0a0ff",
@@ -116,7 +116,7 @@
           {
             "cursor": "#a35bffff",
             "background": "#a35bffff",
-            "selection": "#00b2ff40"
+            "selection": "#a0b0c020"
           },
           {
             "cursor": "#ff8080ff",
@@ -183,7 +183,7 @@
           "punctuation.special": { "color": "#2ab90fff" },
           "punctuation.list_marker": { "color": "#c49d00ff" },
           "tag": { "color": "#ff8080ff" },
-          "attribute": { "color": "#00b2ffff" },
+          "attribute": { "color": "#a35bffff" },
           "property": { "color": "#b8b8b8ff" },
           "variable": { "color": "#b8b8b8ff" },
           "variable.special": { "color": "#ffffffff", "font_style": "italic" },
